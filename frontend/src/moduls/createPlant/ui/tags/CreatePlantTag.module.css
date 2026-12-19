@@ -1,0 +1,66 @@
+.plantTagsList {
+    display: flex;
+    flex-direction: column;
+    margin: 25px 0 25px 0;
+    gap: 16px;
+    font-size: 32px;
+    flex-wrap: wrap;
+    height: 25%;
+    background-color: #f4f2e9b3;
+    justify-content: center;
+    border-radius: 9999px;
+    width: max-content;
+    padding: 16px;
+    position: relative;
+}
+
+.plantTagsList > button{
+    height: max-content;
+
+
+}
+
+.plantTagsList > div {
+    background-color: #486e48cc;
+
+}
+
+
+
+.plantTagsList   > div > div:first-child > p  {
+    color: #fdfcfa;
+
+    width: 100% ;
+
+}
+
+.plantTagsList   > div > div:first-child > span  {
+    color: #486e48;
+
+}
+
+.plantTagsListWrapper {
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    gap: 32px;
+}
+
+.plantTagsListWrapper > p {
+    width: 20%;
+}
+
+.test {
+    max-width: 50%;
+    width: 50%;
+}
+
+.test :global(.tags__control){
+    border-color: black;
+    box-shadow: none;
+
+}
+
+.test :global(.tags__control:hover){
+    border-color: black;
+}

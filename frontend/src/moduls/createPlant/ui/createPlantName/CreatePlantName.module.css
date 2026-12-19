@@ -1,0 +1,32 @@
+.plantName {
+    font-size: 2em;
+}
+
+.plantLatinName {
+    font-size: 1em;
+    font-family: Philosopher-Italic, sans-serif;
+}
+
+.plantNameGenderWrapper {
+    display: flex;
+    align-items: start;
+    gap: 16px;
+}
+
+.plantNameGenderWrapper button {
+    font-weight: 500;
+
+}
+
+
+.plantNameWrapper {
+    margin: 0 0 25px 0 ;
+    display: flex;
+    justify-content: space-between;
+}
+
+.plantNamesWrapper {
+   gap: 32px;
+    display: flex;
+    flex-direction: column;
+}

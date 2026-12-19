@@ -1,0 +1,36 @@
+.complexityWrapper {
+    display: flex;
+    flex-direction: column;
+    height: max-content;
+    font-family: Philosopher-Italic, sans-serif;
+    gap: 8px;
+    font-size: 0.9em;
+    letter-spacing: 0.05em;
+    margin-top: 32px;
+    margin-bottom: 32px;
+}
+
+.complexityWrapper > div {
+    width: 100%;
+    display: flex;
+    align-items: center;
+    background-color: #486e48;
+    color: #fdfcfa;
+}
+
+.complexityWrapper > div > div {
+    color:  #486e48;
+}
+
+.test {
+    margin-top: 32px;
+    display: flex;
+    flex-direction: column;
+
+}
+
+
+.leafList > svg {
+    width: 30px;
+}
+

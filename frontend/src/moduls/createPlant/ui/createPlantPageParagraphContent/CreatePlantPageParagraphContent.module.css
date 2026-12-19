@@ -1,0 +1,15 @@
+.ParagraphContentWrapper {
+    margin-top: 16px;
+    display: flex;
+    flex-direction: column;
+    width: 100%;
+
+}
+
+.ParagraphContentWrapper > button {
+    width: 50%;
+}
+
+.ParagraphContentWrapper > div {
+    height: 20%;
+}

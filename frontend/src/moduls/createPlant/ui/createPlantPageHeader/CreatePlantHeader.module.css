@@ -1,0 +1,40 @@
+.navigationFavorite {
+    display: flex;
+    width: 100%;
+    gap: 8px
+}
+
+.navigationFavorite > svg {
+    min-width: 24px;
+}
+
+.buttonLink {
+    display: flex;
+    width: 100%;
+}
+
+.headerWrapper {
+    display: flex;
+    justify-content: space-between;
+    width: 100%;
+}
+
+.headerWrapperName {
+
+    padding-right: 32px;
+    width: 100%;
+    display: flex;
+    flex-direction: column;
+}
+.headerNameContent {
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-start;
+}
+
+.headerTags > div {
+    display: flex;
+    font-size: 16px;
+    width: 50%;
+    text-wrap: nowrap;
+}

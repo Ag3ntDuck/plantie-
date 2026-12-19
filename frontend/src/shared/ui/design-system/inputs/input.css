@@ -1,0 +1,28 @@
+.inputWrapper {
+    position: relative;
+    display: flex;
+    align-items: center;
+    background-color: #F5F7F6;
+    border-radius: 9999px;
+    border: 1px solid rgba(0, 0, 0, 0.1);
+    font-size: 20px;
+    padding: 8px 8px 8px 16px;
+}
+
+.input {
+    width: 100%;
+    height: 100%;
+}
+
+.inputError {
+    border: 1px solid #e05252;
+    position: absolute;
+    top: 0;
+    right: 0;
+    width: 50%;
+}
+
+.inputErrorMessage {
+    color: #e05252;
+    font-size: 12px;
+}

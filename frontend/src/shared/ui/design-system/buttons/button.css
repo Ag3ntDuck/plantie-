@@ -1,0 +1,121 @@
+.primary {
+    display: flex;
+    justify-content: center;
+    background-color: rgba(244, 242, 233, 0.7);
+    border-radius: 9999px;
+    border: 1px solid rgba(0, 0, 0, 0.1);
+    padding: 8px 16px;
+    transition: background-color 220ms ease,
+    box-shadow 180ms ease,
+    transform 180ms ease;
+}
+
+.secondary {
+
+    display: flex;
+    align-items: center;
+    background-color: #F5F7F6;
+    border-radius: 9999px;
+    border: 1px solid rgba(0, 0, 0, 0.1);
+    padding: 8px 16px;
+    transition: background-color 220ms ease,
+    box-shadow 180ms ease,
+    transform 180ms ease;
+}
+
+.withoutBg {
+    transition: background-color 220ms ease,
+    box-shadow 180ms ease,
+    transform 180ms ease;
+    display: flex;
+    align-items: center;
+    border-radius: 9999px;
+    padding: 8px 16px;
+}
+
+.active {
+    transition: background-color 220ms ease,
+    box-shadow 180ms ease,
+    transform 180ms ease;
+    display: flex;
+    align-items: center;
+    border-radius: 9999px;
+    padding: 8px 16px;
+    color: #fdfcfa;
+    background-color: rgba(72, 110, 72, 0.8);
+    font-family: Philosopher-bold, sans-serif;
+}
+
+
+.primary:hover, .secondary:hover {
+    color: #486E48;
+    background-color: rgba(199, 233, 220, 0.7);
+    scale: 110%;
+
+}
+.primary:hover {
+    background-color:  rgb(229, 227, 219, 0.8)
+}
+
+.withoutBg:hover {
+    scale: 110%;
+}
+
+.active:hover {
+    color: #fdfcfa;
+    scale: 110%;
+    background-color: rgba(72, 110, 72, 0.8);
+}
+
+
+.primary:active, .secondary:active {
+    color: #486E48;
+    background-color: #C7E9DC;
+    transform: translateY(2px);
+    box-shadow:  2px 2px 4px #486E48;
+}
+
+.primary:active {
+    background-color:  rgb(229, 227, 219, 1);
+}
+
+.withoutBg:active {
+    transform: translateY(2px);
+}
+
+.active:active {
+    color: #fdfcfa;
+    background-color: rgba(72, 110, 72, 0.8);
+    transform: translateY(2px);
+}
+
+.primary:focus-visible, .secondary:focus-visible {
+    scale: 110%;
+    border-radius: 9999px;
+    border: 2px solid rgba(0, 0, 0, 0.3);
+    background-color: #C7E9DC;
+}
+
+.primary:focus-visible {
+    background-color: rgb(229, 227, 219, 1);
+}
+
+.active:focus-visible {
+    color: #fdfcfa;
+    background-color: rgba(72, 110, 72, 0.8);
+    scale: 110%;
+    border-radius: 9999px;
+    border: 2px solid rgba(0, 0, 0, 0.3);
+}
+
+.withoutBg:focus-visible {
+    scale: 105%;
+    border-radius: 9999px;
+    border: 2px solid rgba(0, 0, 0, 0.3);
+}
+
+.primary:disabled, .secondary:disabled, .active:disabled, .withoutBg:disabled {
+    border: none;
+    color: rgba(72, 110, 72, 0.3);
+}
+

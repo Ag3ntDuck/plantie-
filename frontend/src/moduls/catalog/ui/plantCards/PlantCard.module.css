@@ -1,0 +1,90 @@
+
+
+.cardListWrapper {
+    transition: all 800ms ease-in-out;
+    display: flex;
+    flex-direction: column;
+    width: 100%;
+    height: 150px;
+    border-radius: 30px;
+    border: 1px solid rgba(0, 0, 0, 0.1);
+    background-color: #FDFCFA;
+}
+
+.cardListImage {
+    width: 100px;
+    position: absolute;
+    transform: translate(-50%, -80%);
+    top: 50%;
+    left: 50%;
+
+}
+
+
+
+.cardListImageWrapper {
+    transition: all 600ms ease-in-out;
+    border: 1px  #C7E9DC  solid;
+    border-radius: 25px;
+    flex: 1.5;
+    background-color: #C7E9DC;
+    display: flex;
+    position: relative;
+    justify-content: space-between;
+
+}
+
+
+
+.cardListName {
+    transition: all 1.1s ease-in-out;
+    flex: 1;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.cardListImageWrapper svg {
+    stroke: #A0AD8E;
+    width: 60px;
+
+}
+
+.cardDescription {
+    opacity: 0;
+    transition: opacity ease-in-out 1000ms;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    transform: translateY(-100px) ;
+    color: #C7E9DC;
+    z-index: -99;
+}
+
+.cardListWrapper:hover .cardDescription{
+    opacity: 1;
+    transform: translateY(-120px) ;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    color: #486E48;
+}
+
+.cardListWrapper:hover .cardListImageWrapper{
+    transform: translateY(-28px) scale(106%);
+    box-shadow: 0 12px 12px rgba(0, 0, 0, 0.2);
+    max-height: 25%;
+}
+
+.cardListWrapper:hover .cardListName {
+    align-items: start;
+}
+
+.cardListWrapper:hover {
+    transform: translateY(-140px) ;
+    position: relative;
+    min-height: 300px;
+    z-index: 9999;
+
+}
+
